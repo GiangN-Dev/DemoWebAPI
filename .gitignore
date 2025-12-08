@@ -1,0 +1,24 @@
+# --- PHẦN CHO FRONTEND (DemoAPI) ---
+DemoAPI/node_modules
+DemoAPI/.next
+DemoAPI/build
+DemoAPI/dist
+DemoAPI/.env.local
+DemoAPI/.env.development.local
+DemoAPI/.env.test.local
+DemoAPI/.env.production.local
+DemoAPI/npm-debug.log*
+DemoAPI/yarn-debug.log*
+DemoAPI/yarn-error.log*
+
+# --- PHẦN CHO BACKEND (StudentManagementAPI) ---
+StudentManagementAPI/bin/
+StudentManagementAPI/obj/
+StudentManagementAPI/.vscode/
+StudentManagementAPI/*.user
+StudentManagementAPI/*.suo
+
+# --- FILE HỆ THỐNG CHUNG ---
+.DS_Store
+Thumbs.db
+.vs/
