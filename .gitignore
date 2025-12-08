@@ -22,3 +22,5 @@ StudentManagementAPI/*.suo
 .DS_Store
 Thumbs.db
 .vs/
+config.bat
+node_modules

@@ -91,7 +91,8 @@ export default function Home() {
                 gpa: student.gpa,
             }))
 
-            setStudents(formattedData)
+            const sortedData = formattedData.sort((a: Student, b: Student) => a.id - b.id);
+            setStudents(sortedData)
             setError(null)
         } catch (err) {
             console.error(err)
